@@ -1,0 +1,190 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  border-bottom: 0.5px solid #e0d8cc;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+.logo span { color: #B47A3A; }
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 20px;
+  color: #666;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+
+.cart-btn {
+  font-size: 15px;
+  font-weight: 500;
+  padding: 7px 18px;
+  border: 0.5px solid #ccc;
+  border-radius: 20px;
+  background: none;
+  cursor: pointer;
+  font-family: 'Jost', sans-serif;
+}
+
+.catalogue {
+  padding: 56px 40px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #B47A3A;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 300;
+  color: #1a1a1a;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  border: 0.5px solid #e0d8cc;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.card:hover { border-color: #B47A3A; }
+
+/* ── Image container ── */
+.card-img {
+  height: 200px;           /* ← baddel el height ki tħib */
+  background: #faf7f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-img img {
+  width: 100%;             /* ← baddel: 100% / auto / valeur fixe ex: 180px */
+  height: 100%;            /* ← baddel: 100% / auto / valeur fixe ex: 180px */
+  object-fit: cover;       /* ← baddel: cover / contain / fill */
+}
+
+/* Fallback lw el taswira ma-loadatsh */
+.card-img-fallback {
+  font-size: 52px;
+  color: #c9a063;
+}
+
+.card-body { padding: 18px; }
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  background: #f5ede0;
+  color: #8a5a20;
+  padding: 3px 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.card-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 19px;
+  font-weight: 400;
+  margin-bottom: 4px;
+}
+
+.card-sub {
+  font-size: 11px;
+  color: #888;
+  letter-spacing: 0.08em;
+  margin-bottom: 8px;
+}
+
+/* ── Description ── */
+.card-desc {
+  font-size: 12px;         /* ← baddel el font size */
+  color: #666;             /* ← baddel el couleur */
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.card-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: #B47A3A;
+  margin-bottom: 14px;
+}
+
+.btn-add {
+  width: 100%;
+  padding: 9px;
+  border: 0.5px solid #B47A3A;
+  background: none;
+  color: #B47A3A;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 2px;
+  font-family: 'Jost', sans-serif;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-add:hover {
+  background: #B47A3A;
+  color: #fff;
+}
+
+.toast {
+  position: fixed;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: #1a1a1a;
+  color: #f5f0e8;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 13px;
+  opacity: 0;
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}

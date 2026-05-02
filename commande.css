@@ -1,0 +1,219 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Jost', sans-serif;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  border-bottom: 0.5px solid #e0d8cc;
+}
+
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+.logo span { color: #B47A3A; }
+
+.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links a { font-size: 15px; color: #666; text-decoration: none; letter-spacing: 0.05em; }
+
+.cart-btn {
+  font-size: 15px;
+  padding: 7px 18px;
+  border: 0.5px solid #ccc;
+  border-radius: 20px;
+  background: none;
+  cursor: pointer;
+  font-family: 'Jost', sans-serif;
+}
+
+.commande { padding: 56px 40px; }
+
+.section-header { text-align: center; margin-bottom: 40px; }
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #B47A3A;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 300;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.box {
+  border: 0.5px solid #e0d8cc;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.box h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 0.5px solid #e0d8cc;
+  font-size: 13px;
+}
+
+.cart-item .price { color: #B47A3A; }
+
+.empty { font-size: 13px; color: #999; padding: 16px 0; text-align: center; }
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 0.5px solid #ccc;
+}
+
+.total .label { font-size: 13px; color: #888; }
+.total .amount { font-size: 18px; font-weight: 500; color: #B47A3A; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.form-g {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 14px;
+}
+
+.form-g label {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+}
+
+.form-g input, .form-g select {
+  padding: 9px 12px;
+  border: 0.5px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: 'Jost', sans-serif;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.pay-opts { display: flex; gap: 10px; margin-top: 4px; }
+
+.pay-opt {
+  flex: 1;
+  padding: 10px 8px;
+  border: 0.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 12px;
+  text-align: center;
+  cursor: pointer;
+  color: #888;
+  transition: all 0.2s;
+}
+
+.pay-opt.active {
+  border-color: #B47A3A;
+  color: #B47A3A;
+  background: #fdf8f2;
+}
+
+.btn-confirm {
+  width: 100%;
+  padding: 13px;
+  background: #1a1a1a;
+  color: #f5f0e8;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  border-radius: 2px;
+  font-family: 'Jost', sans-serif;
+  margin-top: 6px;
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.overlay.show { display: flex; }
+
+.confirm-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 48px 40px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+.confirm-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f5ede0;
+  color: #B47A3A;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.confirm-box h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 300;
+  margin-bottom: 12px;
+}
+
+.confirm-box p { font-size: 14px; color: #666; margin-bottom: 8px; }
+.order-id { font-size: 13px; color: #B47A3A; font-weight: 500; }
+
+.confirm-box button {
+  margin-top: 24px;
+  padding: 11px 28px;
+  background: #1a1a1a;
+  color: #f5f0e8;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  border-radius: 2px;
+  font-family: 'Jost', sans-serif;
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclat d'Or — Commande</title>
+  <link rel="stylesheet" href="commande.css">
+</head>
+
+<body>
+  <nav>
+    <div class="logo">Éclat <span>d'</span>Or</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="catalogue.php">Catalogue</a></li>
+    </ul>
+    <button class="cart-btn">Panier (<span id="cart-count">0</span>)</button>
+  </nav>
+
+  <section class="commande">
+    <div class="section-header">
+      <p class="eyebrow">Finaliser</p>
+      <h2>Votre commande</h2>
+    </div>
+    <div class="checkout-grid">
+
+      <div class="box">
+        <h3>Récapitulatif</h3>
+        <div id="cart-items">
+          <p class="empty">Votre panier est vide.</p>
+        </div>
+        <div class="total">
+          <span class="label">Total</span>
+          <span class="amount" id="cart-total">0 DT</span>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Informations livraison</h3>
+        <div class="form-row">
+          <div class="form-g"><label>Prénom</label><input type="text" id="f-prenom" placeholder="Amine"></div>
+          <div class="form-g"><label>Nom</label><input type="text" id="f-nom" placeholder="Ben Ali"></div>
+        </div>
+        <div class="form-g"><label>Téléphone</label><input type="tel" id="f-tel" placeholder="+216 XX XXX XXX"></div>
+        <div class="form-g"><label>Adresse</label><input type="text" id="f-adresse"
+            placeholder="12 Rue Habib Bourguiba"></div>
+        <div class="form-g">
+          <label>Gouvernorat</label>
+          <select id="f-gov">
+            <option value="">Choisir...</option>
+            <option>Tunis</option>
+            <option>Ariana</option>
+            <option>Ben Arous</option>
+            <option>Manouba</option>
+            <option>Nabeul</option>
+            <option>Bizerte</option>
+            <option>Sousse</option>
+            <option>Monastir</option>
+            <option>Sfax</option>
+            <option>Kairouan</option>
+            <option>Gabès</option>
+            <option>Medenine</option>
+          </select>
+        </div>
+        <div class="form-g">
+          <label>Mode de paiement</label>
+          <div class="pay-opts">
+            <div class="pay-opt active" id="pay-d17" onclick="selectPay('d17')">💳 D17</div>
+            <div class="pay-opt" id="pay-cod" onclick="selectPay('cod')">💵 Livraison</div>
+            <div class="pay-opt" id="pay-vir" onclick="selectPay('vir')">🏦 Virement</div>
+          </div>
+        </div>
+        <button class="btn-confirm" onclick="passerCommande()">Confirmer la commande</button>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="overlay" id="overlay">
+    <div class="confirm-box">
+      <div class="confirm-icon">✓</div>
+      <h2>Commande confirmée !</h2>
+      <p>Merci pour votre achat. Votre commande a bien été reçue🤍.</p>
+      <p class="order-id" id="order-id"></p>
+      <button onclick="fermer()">Merci</button>
+    </div>
+  </div>
+
+  <script src="commande.js"></script>
+</body>
+
+</html>
